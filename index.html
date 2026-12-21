@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; font-src data:; img-src 'self'; style-src 'self'; script-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; font-src data:; img-src 'self'; style-src 'self'; script-src 'self'">
 <meta name="theme-color" content="#faf8f2"><meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="menu-version" content="fcfc31b6a3d5217640c3061752511a3d">
 <title>小鲨鱼食堂 · 今天想吃什么？</title>
 <meta name="description" content="来小鲨鱼食堂，挑几道想吃的菜，或者试试随机点菜。">
 <link rel="icon" href="./shark.svg" type="image/svg+xml">
@@ -29,56 +30,47 @@
   <a class="brand" href="#top" aria-label="小鲨鱼食堂首页"><img src="./shark.svg" width="66" height="57" alt=""><h1>小鲨鱼食堂</h1></a>
   <button class="btn primary draw-btn" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#icon-Dices"/></svg><span>随机点菜</span></button>
 </header>
-<div class="toolbar">
-  <div class="tabs" role="group" aria-label="按分类看菜"><button aria-pressed="true">全部</button><button aria-pressed="false">荤菜</button><button aria-pressed="false">海鲜</button><button aria-pressed="false">素菜</button><button aria-pressed="false">汤羹</button><button aria-pressed="false">主食</button></div>
-  <span class="total" aria-live="polite">示例菜谱 · <span id="count">6</span> 道菜</span>
-</div>
-<noscript>请在浏览器中启用 JavaScript 来选菜和复制菜单。</noscript>
+<div class="toolbar"><div class="tabs" role="group" aria-label="按分类看菜"><button aria-pressed="true">全部</button><button aria-pressed="false">荤菜</button><button aria-pressed="false">海鲜</button><button aria-pressed="false">汤羹</button><button aria-pressed="false">未分类</button></div><span class="total" aria-live="polite"><span id="count">8</span> 道菜</span></div>
+<noscript>请启用 JavaScript 来选菜和复制菜单。</noscript>
 <section class="gallery" aria-label="菜单">
-<article class="tile" data-category="荤菜" data-photo="./food-0.webp">
-  <button class="dish" aria-label="查看红烧肉"><span class="frame"><img src="./food-0.webp" alt="红烧肉" loading="eager" decoding="async"></span>
-    <span class="dish-name">红烧肉</span></button>
-  <button class="plus" aria-label="想吃红烧肉" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
-  <template><section><h3>食材用量</h3><ul><li>五花肉 500 克</li><li>冰糖 15 克</li><li>生姜 4 片</li><li>生抽 2 汤匙</li><li>老抽 1 茶匙</li><li>葱花少许</li></ul></section><section><h3>做法步骤</h3><ol><li>五花肉切大块，冷水下锅焯水，捞出沥干。</li><li>小火煎到边缘微黄，倒出多余的油，放入姜片、冰糖、生抽和老抽，翻炒上色。</li><li>加热水没过肉，盖上锅盖小火焖约 1 小时，肉软后开盖收汁，撒上葱花。</li></ol></section><section class="note"><h3><svg aria-hidden="true"><use href="#icon-Flame"/></svg>烹饪技巧</h3><p>收汁时勤翻动，酱汁薄薄挂在肉上就关火，放凉后还会再稠一点。</p></section></template>
+<article class="tile" data-category="荤菜" data-photo="./plate-50475f70ab916702bf702290c3ac267a.jpg">
+  <button class="dish" aria-label="查看卤肉饭"><span class="frame"><img src="./plate-50475f70ab916702bf702290c3ac267a.jpg" alt="卤肉饭" loading="eager" decoding="async"></span><span class="dish-name">卤肉饭</span></button>
+  <button class="plus" aria-label="想吃卤肉饭" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
 </article>
-<article class="tile" data-category="海鲜" data-photo="./food-1.webp">
-  <button class="dish" aria-label="查看蒜蓉粉丝虾"><span class="frame"><img src="./food-1.webp" alt="蒜蓉粉丝虾" loading="eager" decoding="async"></span>
-    <span class="dish-name">蒜蓉粉丝虾</span></button>
-  <button class="plus" aria-label="想吃蒜蓉粉丝虾" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
-  <template><section><h3>食材用量</h3><ul><li>鲜虾 10 只</li><li>粉丝 1 把</li><li>大蒜 1 头</li><li>生抽 1 汤匙</li><li>葱花少许</li><li>食用油适量</li></ul></section><section><h3>做法步骤</h3><ol><li>粉丝泡软铺在盘底，鲜虾开背去虾线，排在粉丝上。</li><li>小火炒香一半蒜末，关火拌入剩余蒜末和生抽，铺到虾背上。</li><li>水开后上锅蒸到虾肉熟透，撒上葱花。</li></ol></section><section class="note"><h3><svg aria-hidden="true"><use href="#icon-Flame"/></svg>烹饪技巧</h3><p>蒜末炒到浅金色就关火，余温会让颜色继续变深。</p></section></template>
+<article class="tile" data-category="未分类" data-photo="./plate-62f8e6fc6233b57530676ca5b0e0fe10.jpg">
+  <button class="dish" aria-label="查看葱烧豆腐"><span class="frame"><img src="./plate-62f8e6fc6233b57530676ca5b0e0fe10.jpg" alt="葱烧豆腐" loading="eager" decoding="async"></span><span class="dish-name">葱烧豆腐</span></button>
+  <button class="plus" aria-label="想吃葱烧豆腐" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
 </article>
-<article class="tile" data-category="素菜" data-photo="./food-2.webp">
-  <button class="dish" aria-label="查看白灼菜心"><span class="frame"><img src="./food-2.webp" alt="白灼菜心" loading="eager" decoding="async"></span>
-    <span class="dish-name">白灼菜心</span></button>
-  <button class="plus" aria-label="想吃白灼菜心" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
-  <template><section><h3>食材用量</h3><ul><li>菜心 300 克</li><li>大蒜 3 瓣</li><li>生抽 1 汤匙</li><li>食用油少许</li><li>盐少许</li></ul></section><section><h3>做法步骤</h3><ol><li>洗净菜心，较粗的菜梗从中间剖开。</li><li>沸水里加盐和油，先放菜梗，稍后再把叶子浸进去，焯熟捞出。</li><li>热油炒香蒜末，加生抽和一勺热水，淋在菜心上。</li></ol></section><section class="note"><h3><svg aria-hidden="true"><use href="#icon-Flame"/></svg>烹饪技巧</h3><p>菜梗比叶子多烫十几秒，梗和叶的口感刚刚好。</p></section></template>
+<article class="tile" data-category="汤羹" data-photo="./plate-3cd11624aa73fe3d929d3bd8a058ab3c.jpg">
+  <button class="dish" aria-label="查看羊肚菌鸡汤"><span class="frame"><img src="./plate-3cd11624aa73fe3d929d3bd8a058ab3c.jpg" alt="羊肚菌鸡汤" loading="eager" decoding="async"></span><span class="dish-name">羊肚菌鸡汤</span></button>
+  <button class="plus" aria-label="想吃羊肚菌鸡汤" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
 </article>
-<article class="tile" data-category="汤羹" data-photo="./food-3.webp">
-  <button class="dish" aria-label="查看玉米排骨汤"><span class="frame"><img src="./food-3.webp" alt="玉米排骨汤" loading="eager" decoding="async"></span>
-    <span class="dish-name">玉米排骨汤</span></button>
-  <button class="plus" aria-label="想吃玉米排骨汤" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
-  <template><section><h3>食材用量</h3><ul><li>排骨 400 克</li><li>甜玉米 1 根</li><li>胡萝卜 1 根</li><li>生姜 3 片</li><li>盐少许</li></ul></section><section><h3>做法步骤</h3><ol><li>排骨焯水后冲净，玉米切段，胡萝卜切滚刀块。</li><li>排骨加清水和姜片，煮开后转小火炖半小时。</li><li>放入玉米和胡萝卜，炖至排骨软熟，加盐调味。</li></ol></section><section class="note"><h3><svg aria-hidden="true"><use href="#icon-Flame"/></svg>烹饪技巧</h3><p>玉米段纵向剖开，切面多一些，汤里的玉米香会更明显。</p></section></template>
+<article class="tile" data-category="荤菜" data-photo="./plate-ab9636e8f61515b33a49fc826a4456d8.jpg">
+  <button class="dish" aria-label="查看凉拌鸡爪"><span class="frame"><img src="./plate-ab9636e8f61515b33a49fc826a4456d8.jpg" alt="凉拌鸡爪" loading="eager" decoding="async"></span><span class="dish-name">凉拌鸡爪</span></button>
+  <button class="plus" aria-label="想吃凉拌鸡爪" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
 </article>
-<article class="tile" data-category="素菜" data-photo="./food-4.webp">
-  <button class="dish" aria-label="查看番茄炒蛋"><span class="frame"><img src="./food-4.webp" alt="番茄炒蛋" loading="eager" decoding="async"></span>
-    <span class="dish-name">番茄炒蛋</span></button>
-  <button class="plus" aria-label="想吃番茄炒蛋" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
-  <template><section><h3>食材用量</h3><ul><li>番茄 2 个</li><li>鸡蛋 3 个</li><li>葱花少许</li><li>食用油适量</li><li>盐适量</li></ul></section><section><h3>做法步骤</h3><ol><li>番茄切块，鸡蛋加少许盐打散。</li><li>锅里倒油，鸡蛋炒至刚凝固先盛出。</li><li>用余油炒软番茄，出汁后加少许盐，倒回鸡蛋翻匀至熟，撒上葱花。</li></ol></section><section class="note"><h3><svg aria-hidden="true"><use href="#icon-Flame"/></svg>烹饪技巧</h3><p>一半番茄切碎熬汁，另一半切大块，口感更好。</p></section></template>
+<article class="tile" data-category="荤菜" data-photo="./plate-bf906fad2ca02b6b9e9d4193cca673fc.jpg">
+  <button class="dish" aria-label="查看红烧牛腩"><span class="frame"><img src="./plate-bf906fad2ca02b6b9e9d4193cca673fc.jpg" alt="红烧牛腩" loading="eager" decoding="async"></span><span class="dish-name">红烧牛腩</span></button>
+  <button class="plus" aria-label="想吃红烧牛腩" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
 </article>
-<article class="tile" data-category="主食" data-photo="./food-5.webp">
-  <button class="dish" aria-label="查看葱油拌面"><span class="frame"><img src="./food-5.webp" alt="葱油拌面" loading="eager" decoding="async"></span>
-    <span class="dish-name">葱油拌面</span></button>
-  <button class="plus" aria-label="想吃葱油拌面" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
-  <template><section><h3>食材用量</h3><ul><li>细面 180 克</li><li>小葱 1 把</li><li>生抽 2 汤匙</li><li>老抽 1 茶匙</li><li>白糖 1 茶匙</li><li>食用油 3 汤匙</li></ul></section><section><h3>做法步骤</h3><ol><li>小葱洗净晾干，切段，葱白和葱绿分开。</li><li>先用小火将葱白煎香，再加葱绿熬至焦黄。关火稍晾，加入生抽、老抽和糖，拌匀。</li><li>细面煮熟，捞出沥水，加入适量葱油酱汁拌匀，铺上葱段。</li></ol></section><section class="note"><h3><svg aria-hidden="true"><use href="#icon-Flame"/></svg>烹饪技巧</h3><p>面条捞出后趁热拌，先少放一点酱汁，尝过再添。</p></section></template>
+<article class="tile" data-category="海鲜" data-photo="./plate-0dc2d6bc223f5fd3535f19c6f65800f0.jpg">
+  <button class="dish" aria-label="查看咖喱虾"><span class="frame"><img src="./plate-0dc2d6bc223f5fd3535f19c6f65800f0.jpg" alt="咖喱虾" loading="eager" decoding="async"></span><span class="dish-name">咖喱虾</span></button>
+  <button class="plus" aria-label="想吃咖喱虾" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
 </article>
-</section>
-<p class="sample-mobile">示例菜谱 · 共 6 道菜</p>
+<article class="tile" data-category="荤菜" data-photo="./plate-19887041c23558ef4a3c0228cc93f8f8.jpg">
+  <button class="dish" aria-label="查看烤鱼"><span class="frame"><img src="./plate-19887041c23558ef4a3c0228cc93f8f8.jpg" alt="烤鱼" loading="lazy" decoding="async"></span><span class="dish-name">烤鱼</span></button>
+  <button class="plus" aria-label="想吃烤鱼" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
+</article>
+<article class="tile" data-category="荤菜" data-photo="./plate-8a540f6442c79280a4eb31c764537114.jpg">
+  <button class="dish" aria-label="查看肉蟹煲"><span class="frame"><img src="./plate-8a540f6442c79280a4eb31c764537114.jpg" alt="肉蟹煲" loading="lazy" decoding="async"></span><span class="dish-name">肉蟹煲</span></button>
+  <button class="plus" aria-label="想吃肉蟹煲" aria-pressed="false"><span><svg aria-hidden="true"><use href="#icon-Plus"/></svg><svg aria-hidden="true"><use href="#icon-Check"/></svg></span></button>
+</article></section>
 <div class="basket-wrap" hidden><button class="basket" aria-haspopup="dialog"><span><svg aria-hidden="true"><use href="#icon-ShoppingBasket"/></svg><span id="quantity"></span></span><span>查看菜单</span></button></div>
 <div class="sr-only" id="notice" role="status"></div>
 </main>
 <div class="shade" hidden></div>
 <dialog id="viewer" aria-labelledby="dish-title" aria-modal="true">
-  <div class="viewer-top"><span class="view-tag regular"><svg aria-hidden="true"><use href="#icon-Utensils"/></svg>示例菜谱</span>
+  <div class="viewer-top"><span class="view-tag regular"><svg aria-hidden="true"><use href="#icon-Utensils"/></svg>小鲨鱼食堂</span>
     <span class="view-tag lucky"><svg aria-hidden="true"><use href="#icon-Dices"/></svg>今天吃这道？</span>
     <button class="round" aria-label="关闭菜谱" data-close><svg aria-hidden="true"><use href="#icon-X"/></svg></button></div>
   <div class="cover"></div>
@@ -99,6 +91,7 @@
   <div class="pair"><button class="btn light" data-close>继续选菜</button>
     <button class="btn primary" id="copy"><span>复制菜单</span></button></div>
 </dialog>
+<script src="./refresh.js" defer></script>
 <script src="./menu.js" defer></script>
 
 </body></html>
